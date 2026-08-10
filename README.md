@@ -237,11 +237,13 @@ API | Description | Auth | HTTPS | CORS |
 API | Description | Auth | HTTPS | CORS |
 |---|---|---|---|---|
 | [Cloudmersive Validate](https://cloudmersive.com/validate-api) | Validate email addresses, phone numbers, VAT numbers and domain names | `apiKey` | Yes | Yes |
+| [Email Verifier](https://rapidapi.com/forcomapis-forcomapis-default/api/email-verifier-syntax-mx-disposable-detection) | Verify email deliverability via syntax, MX record and disposable-domain checks | `apiKey` | Yes | Unknown |
 | [languagelayer](https://languagelayer.com) | Language detection | No | Yes | Unknown |
 | [Lob.com](https://lob.com/) | US Address Verification | `apiKey` | Yes | Unknown |
 | [mailboxlayer](https://mailboxlayer.com) | Email address validation | No | Yes | Unknown |
 | [NumValidate](https://numvalidate.com) | Open Source phone number validation | No | Yes | Unknown |
 | [numverify](https://numverify.com) | Phone number validation | No | Yes | Unknown |
+| [Phone Number Validator & Formatter](https://rapidapi.com/forcomapis-forcomapis-default/api/phone-number-validator-formatter-global-e-164-parser) | Validate and format global phone numbers into E.164 format | `apiKey` | Yes | Unknown |
 | [PurgoMalum](http://www.purgomalum.com) | Content validator against profanity & obscenity | No | No | Unknown |
 | [US Autocomplete](https://smartystreets.com/docs/cloud/us-autocomplete-api) | Enter address data quickly with real-time address suggestions | `apiKey` | Yes | Yes |
 | [US Extract](https://smartystreets.com/products/apis/us-extract-api) | Extract postal addresses from any text including emails | `apiKey` | Yes | Yes |
@@ -264,7 +266,9 @@ API | Description | Auth | HTTPS | CORS |
 | [CDNJS](https://api.cdnjs.com/libraries/jquery) | Library info on CDNJS | No | Yes | Unknown |
 | [Changelogs.md](https://changelogs.md) | Structured changelog metadata from open source projects | No | Yes | Unknown |
 | [CountAPI](https://countapi.xyz) | Free and simple counting service. You can use it to track page hits and specific events | No | Yes | Yes |
+| [CSV to JSON Converter](https://rapidapi.com/forcomapis-forcomapis-default/api/csv-to-json-converter-smart-parser-with-auto-detection) | Convert CSV files to JSON with automatic delimiter and header detection | `apiKey` | Yes | Unknown |
 | [DigitalOcean Status](https://status.digitalocean.com/api/v1) | Status of all DigitalOcean services | No | Yes | Unknown |
+| [Domain Availability Checker](https://rapidapi.com/forcomapis-forcomapis-default/api/domain-availability-checker-rdap-based-whois-alternative) | RDAP-based domain availability and registration lookup | `apiKey` | Yes | Unknown |
 | [DomainDb Info](https://domainsdb.info/apidomainsdb/index.php) | Domain name search to find all domains containing particular words/phrases/etc | No | Yes | Unknown |
 | [Faceplusplus](https://www.faceplusplus.com/) | A tool to detect face | `OAuth` | Yes | Unknown |
 | [Genderize.io](https://genderize.io) | Estimates a gender from a first name | No | Yes | Yes |
@@ -279,6 +283,7 @@ API | Description | Auth | HTTPS | CORS |
 | [JSON 2 JSONP](https://json2jsonp.com/) | Convert JSON to JSONP (on-the-fly) for easy cross-domain data requests using client-side JavaScript | No | Yes | Unknown |
 | [JSONbin.io](https://jsonbin.io) | Free JSON storage service. Ideal for small scale Web apps, Websites and Mobile apps | `apiKey` | Yes | Yes |
 | [Judge0](https://api.judge0.com/) | Compile and run source code | No | Yes | Unknown |
+| [JWT Decoder](https://rapidapi.com/forcomapis-forcomapis-default/api/jwt-decoder-token-inspector-expiry-checker) | Decode JWT header/payload and check token expiry | `apiKey` | Yes | Unknown |
 | [Let's Validate](https://github.com/letsvalidate/api) | Uncovers the technologies used on websites and URL to thumbnail | No | Yes | Unknown |
 | [License-API](https://github.com/cmccandless/license-api/blob/master/README.md) | Unofficial REST API for choosealicense.com | No | Yes | No |
 | [LiveEdu](https://www.liveedu.tv/developer/applications/) | Live Coding Streaming | `OAuth` | Yes | Unknown |
@@ -293,6 +298,7 @@ API | Description | Auth | HTTPS | CORS |
 | [Pusher Beams](https://pusher.com/beams) | Push notifications for Android & iOS | `apiKey` | Yes | Unknown |
 | [QR code](http://qrtag.net/api/) | Create an easy to read QR code and URL shortener | No | Yes | Yes |
 | [QR code](http://goqr.me/api/) | Generate and decode / read QR code graphics | No | Yes | Unknown |
+| [QR Code Generator](https://rapidapi.com/forcomapis-forcomapis-default/api/qr-code-generator-custom-png-qr-codes-on-demand) | Generate custom QR code PNGs on demand | `apiKey` | Yes | Unknown |
 | [QuickChart](https://quickchart.io/) | Generate chart and graph images | No | Yes | Yes |
 | [ReqRes](https://reqres.in/ ) | A hosted REST-API ready to respond to your AJAX requests | No | Yes | Unknown |
 | [Scrape Website Email](https://market.mashape.com/tommytcchan/scrape-website-email) | Grabs email addresses from a URL | `X-Mashape-Key` | Yes | Unknown |
@@ -300,7 +306,11 @@ API | Description | Auth | HTTPS | CORS |
 | [ScreenshotAPI.net](https://screenshotapi.net/) | Create pixel-perfect website screenshots | `apiKey` | Yes | Yes |
 | [SHOUTCLOUD](http://shoutcloud.io/) | ALL-CAPS AS A SERVICE | No | No | Unknown |
 | [StackExchange](https://api.stackexchange.com/) | Q&A forum for developers | `OAuth` | Yes | Unknown |
+| [Text Cleaner](https://rapidapi.com/forcomapis-forcomapis-default/api/text-cleaner-unicode-normalizer-whitespace-sanitizer) | Normalize Unicode and clean whitespace/control characters from text | `apiKey` | Yes | Unknown |
+| [URL Metadata Extractor](https://rapidapi.com/forcomapis-forcomapis-default/api/url-metadata-extractor-open-graph-title-favicon-scraper) | Extract title, description, Open Graph image and favicon from a URL | `apiKey` | Yes | Unknown |
+| [User-Agent Parser](https://rapidapi.com/forcomapis-forcomapis-default/api/user-agent-parser-browser-os-device-detection) | Parse User-Agent strings into browser, OS, device and bot data | `apiKey` | Yes | Unknown |
 | [Verse](https://verse.pawelad.xyz/) | Check what's the latest version of your favorite open-source project | No | Yes | Unknown |
+| [Website Screenshot & PDF API](https://rapidapi.com/forcomapis-forcomapis-default/api/website-screenshot-pdf) | Full-page website screenshots and PDFs rendered with headless Chrome | `apiKey` | Yes | Unknown |
 | [XML to JSON](https://developers.wso2apistore.com/) | Integration developer utility APIs | No | Yes | Unknown |
 
 **[⬆ Back to Index](#index)**
@@ -320,7 +330,9 @@ API | Description | Auth | HTTPS | CORS |
 |---|---|---|---|---|
 | [Cloudmersive Document and Data Conversion](https://cloudmersive.com/convert-api) | HTML/URL to PDF/PNG, Office documents to PDF, image conversion | `apiKey` | Yes | Yes |
 | [File.io](https://www.file.io) | File Sharing | No | Yes | Unknown |
+| [Invoice & Receipt Extractor](https://rapidapi.com/forcomapis-forcomapis-default/api/invoice-receipt-extractor-ocr-powered-data-extraction) | OCR-powered extraction of vendor, date, line items and totals from invoices/receipts | `apiKey` | Yes | Unknown |
 | [Mercury](https://mercury.postlight.com/web-parser/) | Web parser | `apiKey` | Yes | Unknown |
+| [PDF Text Extractor](https://rapidapi.com/forcomapis-forcomapis-default/api/pdf-text-extractor-fast-accurate-document-parser1) | Extract text and metadata from PDF documents | `apiKey` | Yes | Unknown |
 | [pdflayer](https://pdflayer.com) | HTML/URL to PDF | `apiKey` | Yes | Unknown |
 | [Pocket](https://getpocket.com/developer/) | Bookmarking service | `OAuth` | Yes | Unknown |
 | [PrexView](https://prexview.com) | Data from XML or JSON to PDF, HTML or Image | `apiKey` | Yes | Unknown |
@@ -466,6 +478,7 @@ API | Description | Auth | HTTPS | CORS |
 | [Indian Cities](https://indian-cities-api-nocbegfhqg.now.sh/) | Get all Indian cities in a clean JSON Format | No | Yes | Yes |
 | [IP 2 Country](https://ip2country.info) | Map an IP to a country | No | Yes | Unknown |
 | [IP Address Details](https://ipinfo.io/) | Find geolocation with ip address | No | Yes | Unknown |
+| [IP Geolocation Lookup](https://rapidapi.com/forcomapis-forcomapis-default/api/ip-geolocation-lookup-country-eu-detection) | Resolve IPv4/IPv6 addresses to country and EU membership, single or batch | `apiKey` | Yes | Unknown |
 | [IP Location](http://ip-api.com/) | Find location with ip address | No | No | Unknown |
 | [IP Location](https://ipapi.co/) | Find IP address location information | No | Yes | Unknown |
 | [IP Sidekick](https://ipsidekick.com) | Geolocation API that returns extra information about an IP address | `apiKey` | Yes | Unknown |
@@ -744,7 +757,9 @@ API | Description | Auth | HTTPS | CORS |
 | [CRXcavator](https://crxcavator.io/apidocs) | Chrome extension risk scoring | `apiKey` | Yes | Unknown |
 | [FilterLists](https://filterlists.com/api) | Lists of filters for adblockers and firewalls | No | Yes | Unknown |
 | [HaveIBeenPwned](https://haveibeenpwned.com/API/v3) | Passwords which have previously been exposed in data breaches | `apiKey` | Yes | Unknown |
+| [HTML Sanitizer](https://rapidapi.com/forcomapis-forcomapis-default/api/html-sanitizer-xss-safe-content-cleaner) | Strip XSS vectors from untrusted HTML while preserving safe formatting | `apiKey` | Yes | Unknown |
 | [National Vulnerability Database](https://nvd.nist.gov/vuln/Data-Feeds/JSON-feed-changelog) | U.S. National Vulnerability Database | No | Yes | Unknown |
+| [Password Strength Checker](https://rapidapi.com/forcomapis-forcomapis-default/api/password-strength-checker-entropy-breach-detection) | Score password strength with entropy analysis and breach-database detection | `apiKey` | Yes | Unknown |
 | [SecurityTrails](https://securitytrails.com/corp/apidocs) | Domain and IP related information such as current and historical WHOIS and DNS records | `apiKey` | Yes | Unknown |
 | [Shodan](https://developer.shodan.io/) | Search engine for Internet connected devices | `apiKey` | Yes | Unknown |
 | [UK Police](https://data.police.uk/docs/) | UK Police data | No | Yes | Unknown |
